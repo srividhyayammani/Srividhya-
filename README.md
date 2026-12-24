@@ -1,37 +1,39 @@
 # Srividhya Yammani | AI & Data Portfolio
 
-BCA student building practical projects in data analytics, machine learning and generative AI.
+BCA student (expected graduation: 2027) building practical projects in **Python, SQL, data analytics and machine learning**, with a growing focus on GenAI and retrieval-augmented generation (RAG).
 
-I am focused on learning how to take a project from raw data to a working application: understand the problem, prepare data, build a solution, evaluate it, explain the trade-offs and make it usable.
+I enjoy turning raw data into useful outputs: understanding the problem, preparing data, building an analysis or model, checking the results and communicating the limitations clearly.
 
-## Skills I am developing
+## Technical skills
 
 - **Programming:** Python, SQL
 - **Data analysis:** pandas, NumPy, exploratory data analysis, data visualisation
 - **Business intelligence:** Power BI, Excel
-- **Machine learning:** scikit-learn, regression, classification, model evaluation
-- **Application development:** Streamlit, REST API fundamentals
-- **Generative AI:** LLM fundamentals, embeddings and retrieval-augmented generation (learning focus)
+- **Machine learning:** scikit-learn, regression, classification, preprocessing and model evaluation
+- **App development:** Streamlit, REST API fundamentals
+- **Currently learning:** NLP, Transformers, LLMs, embeddings, RAG and LangChain
 
 ## Selected projects
 
-| Project | What it demonstrates |
+| Project | Focus |
 |---|---|
-| [AI Data Analysis](https://github.com/srividhyayammani/AI_Data_Analysis) | CSV exploration and interactive Streamlit EDA |
-| [House Price Prediction](https://github.com/srividhyayammani/house-price-prediction) | Regression pipeline, preprocessing and evaluation |
-| [Healthcare Capstone](https://github.com/srividhyayammani/healthcare-capstone) | Python, SQL and Power BI analytics |
-| [Retail Sales Analysis](https://github.com/srividhyayammani/Retail_Sales_Analysis) | Retail KPI and trend dashboard |
-| [E-Commerce Sales Analytics](https://github.com/srividhyayammani/Ecommerce_Sales_Analytics) | Transaction analysis and RFM segmentation |
+| [AI Data Analysis](https://github.com/srividhyayammani/AI_Data_Analysis) | Interactive CSV exploration and Streamlit-based EDA |
+| [House Price Prediction](https://github.com/srividhyayammani/house-price-prediction) | Regression workflow with preprocessing and model evaluation |
+| [Healthcare Capstone](https://github.com/srividhyayammani/healthcare-capstone) | Healthcare data analysis using Python, SQL and a Streamlit dashboard |
+| [Retail Sales Analysis](https://github.com/srividhyayammani/Retail_Sales_Analysis) | Store-sales data preparation, KPI analysis and exploratory trends |
 
-## Current priorities
+> Project repositories are being improved for reproducibility, testing and clearer documentation. Check each repository's current default branch for the latest available implementation; work in open pull requests is not yet part of `main`.
 
-1. Make each project reproducible with clear setup instructions.
-2. Add tests and document actual evaluation results.
-3. Deploy selected Streamlit applications.
-4. Build an end-to-end RAG application with source-grounded answers.
+## Current learning goals
+
+1. Strengthen Python, SQL and practical machine-learning fundamentals.
+2. Build and explain end-to-end projects with reproducible workflows.
+3. Develop an end-to-end RAG application with source-grounded answers.
+4. Prepare for AI/ML Engineer and Data Analyst internship opportunities.
 
 ## Connect
 
 - GitHub: [@srividhyayammani](https://github.com/srividhyayammani)
 
-*This portfolio is a work in progress. Skills and project status are described conservatively; each repository should be reviewed for its current implementation and limitations.*
+---
+*This portfolio is a work in progress. I aim to describe skills and project outcomes accurately and avoid unverified performance claims.*
